@@ -19,7 +19,7 @@ COPY package.json package-lock.json ./
 # --omit=dev: walang typescript/vitest/drizzle-kit/nodemon sa production
 RUN npm ci --omit=dev && npm cache clean --force
 
-FROM alpine:3.24
+FROM alpine:3.25
 # Iniuugnay ang image sa repo sa GitHub (GHCR) — makikita kung saang code ito galing
 LABEL org.opencontainers.image.source=https://github.com/nelson1869-ai/auth-learning
 
